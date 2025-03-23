@@ -1,5 +1,3 @@
-Welcome to the travel_adapter_finder wiki!
-
   # Travel Adapter Finder Wiki
 
   Welcome to the Travel Adapter Finder wiki! This repository contains the code for [traveladapterfinder.com](https://traveladapterfinder.com), a user-friendly website that helps users find the correct travel adapters for different countries.
